@@ -1,0 +1,310 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+/* header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100px;
+  position: fixed;
+  font-size: 32px;
+  margin-top: 32px;
+  padding-left: 130px;
+  padding-right: 130px;
+}
+.header h2 {
+  font-family: "Pacifico", handwriting;
+  color: white;
+}
+.header ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+.header a {
+  color: white;
+  font-family: "Readex Pro", sans-serif;
+}
+.secT1 {
+  width: 100%;
+  height: 100vh;
+  background-image: url("./assets/img1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.secDiv1 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  font-family: "Readex Pro", sans-serif;
+  top: 200px;
+}
+.secDiv1 h3 {
+  font-size: 24px;
+  color: white;
+}
+.secDiv1 h1 {
+  font-size: 48px;
+  color: white;
+  font-family: "Readex Pro", sans-serif;
+}
+.button1 {
+  color: white;
+  width: 90px;
+  height: 38px;
+  border-radius: 8px;
+  background-color: #2b6f3e;
+  margin-top: 24px;
+  outline: none;
+  border: 0;
+}
+.set {
+  display: flex;
+  align-items: center;
+  padding: 32px;
+  gap: 32px;
+  font-size: 32px;
+  color: white;
+}
+.sec2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 100px;
+  width: 100%;
+}
+.sec2D1 {
+  display: flex;
+  gap: 13px;
+}
+.sec2img1 {
+  margin-top: 30px;
+  width: 150px;
+  height: 300px;
+  margin-bottom: 50px;
+}
+.sec2img2 {
+  margin-bottom: 30px;
+  width: 150px;
+  height: 300px;
+  margin-bottom: 50px;
+}
+.sec2D2 {
+  font-family: "Readex Pro", sans-serif;
+}
+.sec2D2 h3 {
+  font-size: 32px;
+  width: 366px;
+  margin: 24px;
+}
+.sec2D2 p {
+  font-size: 18px;
+  width: 459px;
+  margin: 24px;
+  color: #959595;
+}
+.button2 {
+  color: white;
+  width: 90px;
+  height: 38px;
+  border-radius: 8px;
+  background-color: #2b6f3e;
+  margin: 24px;
+  outline: none;
+  border: 0;
+}
+.sec3 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.sec3D {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: center;
+  color: white;
+  width: 950px;
+}
+.sec3 h2 {
+  width: 400px;
+  height: 80px;
+  font-family: "Readex Pro", sans-serif;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 38px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.sec3D h3 {
+  position: absolute;
+  font-size: 32px;
+  top: 280px;
+}
+.sec3D p {
+  position: absolute;
+  font-size: 16px;
+  top: 320px;
+}
+.sec3D1 {
+  width: 274px;
+  height: 346px;
+  position: relative;
+  background-image: url("./assets/img4.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+.sec3D2 {
+  width: 274px;
+  height: 346px;
+  position: relative;
+  background-image: url("./assets/img5.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+.sec3D3 {
+  width: 274px;
+  height: 346px;
+  position: relative;
+  background-image: url("./assets/img6.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 6px;
+}
+/* section 4 */
+.sec4 {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 34px;
+}
+.sec4 h2 {
+  font-family: "Readex Pro", sans-serif;
+  font-size: 32px;
+  font-weight: 500px;
+  font-style: Medium;
+  padding-bottom: 40px;
+}
+.sec4 div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 34px;
+  margin-right: 34px;
+}
+.sec4D1 {
+  width: 295px;
+  height: 373px;
+  position: relative;
+  background-image: url("./assets/img7.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.sec4D2 {
+  width: 295px;
+  height: 373px;
+  background-image: url("./assets/img8.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.sec4D3 {
+  width: 295px;
+  height: 373px;
+  background-image: url("./assets/img9.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+div div div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  width: 951px;
+  border-radius: 8px;
+  background-color: white;
+  position: absolute;
+  bottom: 16px;
+  width: 257px;
+  height: 60px;
+}
+div div div h5 {
+  font-family: "Readex Pro", sans-serif;
+  font-size: 24px;
+}
+div div div p {
+  font-family: "Readex Pro", sans-serif;
+  font-size: 16px;
+  color: #959595;
+}
+/* Section 5 */
+.sec5 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 1180px;
+  height: 334px;
+  position: relative;
+  background-color: #2b6f3e;
+  top: 101px;
+  left: 160px;
+  border-radius: 16px;
+  color: white;
+}
+.sec5 h3 {
+  font-family: "Readex Pro", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  font-style: Medium;
+  padding-bottom: 16x;
+}
+.sec5 p {
+  font-family: "Readex Pro", sans-serif;
+  font-size: 18px;
+  font-weight: 40px;
+  font-style: Medium;
+  padding-bottom: 16px;
+}
+.sec5 button {
+  width: 146px;
+  height: 38px;
+  font-family: "Readex Pro", sans-serif;
+  font-size: 14px;
+  border-radius: 6px;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 200px;
+  width: 100%;
+  height: 84px;
+  background-color: #2b6f3e;
+  color: white;
+  font-family: "Readex Pro", sans-serif;
+  font-size: 16;
+  font-weight: 500px;
+  font-style: Medium;
+}
